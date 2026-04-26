@@ -1,0 +1,16 @@
+PACMAN GAME IN ASSEMBLY LANGUAGE (MASM615)
+
+Developed a classic Pac-Man game from scratch in 8086 Assembly language using MASM615 and the Irvine library (limited to input/graphics). Designed and implemented three progressively challenging levels with unique maze layouts, ghost AI behaviors, and game mechanics.
+
+Key features:
+- Real-time player movement and collision detection with walls, dots, ghosts, and power-ups.
+- Multi-level gameplay: Level 1 (basic ghost chase), Level 2 (power pellets that temporarily allow ghost elimination for 20 seconds), Level 3 (teleportation paths, faster ghosts, boss ghost, and life-increasing cherry).
+- Ghost AI with distinct behaviors (chasing, ambushing, cutting off paths, coordinated movement).
+- Lives system (3 lives), score tracking, and power-up timers.
+- File handling to store and sort high scores by player name persistently.
+- Sound effects integrated during gameplay events.
+- Complete user interface: welcome screen (name input), game menu, gameplay screen, pause functionality, instructions, and high-score display.
+- Graphics handling within 640x480 screen resolution.
+- Followed strict Assembly programming practices: modular procedures, stack-based parameter passing (push/pop), no high-level directives, well-commented and indented code.
+
+This project demonstrates low-level systems programming, game logic design, real-time input handling, AI behavior implementation, and persistent data management.

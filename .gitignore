@@ -1,0 +1,27 @@
+# MASM / Irvine32 / Visual Studio Build Artifacts
+*.exe
+*.obj
+*.lst
+*.ilk
+*.pdb
+*.idb
+*.exp
+*.lib
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.filters
+*.tlog
+*.lastbuildstate
+*.recipe
+*.ipch
+*.log
+
+# Temporary / OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
